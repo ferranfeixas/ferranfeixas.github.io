@@ -1,0 +1,23 @@
+---
+title: "Team"
+description: "The current research team supervised by Ferran Feixas at IQCC and University of Girona."
+toc: false
+---
+
+::: {.page-intro}
+<div class="eyebrow">People</div>
+
+Ferran's current research team works across biomolecular simulation, biocatalysis, protein dynamics and supramolecular chemistry. The wider CompBioCat group is co-led with Marc Garcia-Borràs at IQCC, University of Girona.
+:::
+
+![](assets/images/team/compbiocat-team.jpg){fig-alt="Members of the CompBioCat research team outdoors in Girona" width="100%"}
+
+## Current researchers
+
+{{< include _generated/team-cards.html >}}
+
+## CompBioCat
+
+The broader CompBioCat research team is co-led by Ferran Feixas and Marc Garcia-Borràs. It integrates molecular dynamics, enhanced sampling, quantum chemistry, QM/MM and computational design to understand and engineer biochemical and biocatalytic systems.
+
+[Visit the CompBioCat website →](https://compbiocat.github.io/)

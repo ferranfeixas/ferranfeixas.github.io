@@ -1,0 +1,72 @@
+project:
+  type: website
+  output-dir: _site
+  pre-render: python3 scripts/render_data.py
+  render:
+    - index.qmd
+    - research.qmd
+    - publications.qmd
+    - team.qmd
+    - projects.qmd
+    - teaching.qmd
+    - cv.qmd
+    - contact.qmd
+
+website:
+  title: "Ferran Feixas | Computational Biochemistry & Biomolecular Design"
+  site-url: "https://ferranfeixas.github.io"
+  description: "Ferran Feixas develops computational strategies to connect molecular dynamics, environment and reactivity with biomolecular function and design."
+  favicon: assets/images/favicon.svg
+  open-graph:
+    title: "Ferran Feixas | Computational Biochemistry & Biomolecular Design"
+    description: "Computational strategies for understanding molecular dynamics, environment, reactivity and biomolecular design."
+    image: assets/images/team/compbiocat-team.jpg
+  twitter-card:
+    image: assets/images/team/compbiocat-team.jpg
+  navbar:
+    title: "Ferran Feixas"
+    background: light
+    pinned: true
+    collapse-below: lg
+    left:
+      - text: Research
+        href: research.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Team
+        href: team.qmd
+      - text: Projects
+        href: projects.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: CV
+        href: cv.qmd
+      - text: Contact
+        href: contact.qmd
+  page-footer:
+    left: |
+      **Ferran Feixas**  
+      IQCC · University of Girona  
+      Girona, Catalonia, Spain
+    center: |
+      [Email](mailto:ferran.feixas@udg.edu) · [ORCID](https://orcid.org/0000-0001-5147-0000) · [GitHub](https://github.com/ferranfeixas)
+    right: |
+      [CompBioCat](https://compbiocat.github.io/)  
+      Computational Biochemistry & Biomolecular Design
+
+format:
+  html:
+    canonical-url: true
+    theme:
+      - cosmo
+      - assets/css/styles.scss
+    toc: true
+    toc-location: right
+    smooth-scroll: true
+    link-external-newwindow: true
+    anchor-sections: true
+    html-math-method: katex
+    lang: en
+
+execute:
+  freeze: auto

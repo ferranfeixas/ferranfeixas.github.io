@@ -1,0 +1,64 @@
+- name: Daniel Bosch-Coch
+  role: Postdoctoral Researcher
+  photo: assets/images/team/daniel-bosch.jpg
+  research_topic: ""
+  supervisors: Ferran Feixas and Marc Garcia-Borràs
+  status: current
+  order: 1
+
+- name: Aqza Elza John
+  role: PhD Researcher
+  photo: assets/images/team/aqza-elza-john.jpg
+  research_topic: Computational modelling of electrostatic confinement in biocatalysis
+  supervisors: Ferran Feixas and Marc Garcia-Borràs
+  status: current
+  order: 2
+
+- name: Clara Sabrià Figueras
+  role: PhD Researcher
+  photo: assets/images/team/clara-sabria.jpg
+  research_topic: Host-guest interactions, reactivity and intrinsic dynamics in complex supramolecular systems
+  supervisors: Ferran Feixas and Xavi Ribas
+  status: current
+  order: 3
+
+- name: Cristina Berga Domínguez
+  role: PhD Researcher
+  photo: assets/images/team/cristina-berga.jpg
+  research_topic: Integrative computational modelling of dynamic effects on catalysis
+  supervisors: Ferran Feixas and Marc Garcia-Borràs
+  status: current
+  order: 4
+
+- name: Hande Abeş
+  role: PhD Researcher
+  photo: assets/images/team/hande-abes.jpg
+  research_topic: Bridging scales in computational modelling of biochemical and biocatalytic processes
+  supervisors: Ferran Feixas and Marc Garcia-Borràs
+  status: current
+  order: 5
+
+- name: Helena Giramé Rizzo
+  role: PhD Researcher
+  photo: assets/images/team/helena-girame.jpg
+  research_topic: Integrative computational modelling of biochemical and biocatalytic processes
+  supervisors: Ferran Feixas and Marc Garcia-Borràs
+  status: current
+  order: 6
+
+- name: Itzel Muro Puente
+  role: PhD Researcher
+  photo: assets/images/team/itzel-muro-puente.jpg
+  research_topic: ""
+  supervisors: ""
+  status: current
+  order: 7
+
+- name: Raúl Lago-Saavedra
+  role: PhD Researcher
+  photo: assets/images/team/raul-lago-saavedra.jpg
+  research_topic: Computational reconstruction of the time evolution of biomolecular processes
+  supervisors: Ferran Feixas and Marc Garcia-Borràs
+  status: current
+  order: 8
+

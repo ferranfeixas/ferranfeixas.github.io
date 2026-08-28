@@ -1,0 +1,54 @@
+- id: igps-2022
+  year: 2022
+  title: Time Evolution of the Millisecond Allosteric Activation of Imidazole Glycerol Phosphate Synthase
+  authors: C. Calvó-Tusell; M. A. Maria-Solano; S. Osuna; F. Feixas
+  journal: Journal of the American Chemical Society 144, 7146–7159
+  doi: 10.1021/jacs.1c12629
+  note: Corresponding author; RSEQ award for best computational chemistry publication of 2022
+  theme: Protein allostery
+
+- id: protonation-2022
+  year: 2022
+  title: Changes in Protonation States of In-Pathway Residues Can Alter Ligand Binding Pathways Obtained from Spontaneous Binding Molecular Dynamics Simulations
+  authors: H. Giramé; M. Garcia-Borràs; F. Feixas
+  journal: Frontiers in Molecular Biosciences 9, 922361
+  doi: 10.3389/fmolb.2022.922361
+  note: Corresponding author
+  theme: Environment-dependent function
+
+- id: c70-2024
+  year: 2024
+  title: Regioswitchable Bingel Bis-Functionalization of Fullerene C70 via Supramolecular Masks
+  authors: V. Iannace; C. Sabrià; Y. Xu; M. von Delius; I. Imaz; D. Maspoch; F. Feixas; X. Ribas
+  journal: Journal of the American Chemical Society 146, 5186–5194
+  doi: 10.1021/jacs.3c10808
+  note: Corresponding author
+  theme: Supramolecular reactivity
+
+- id: encapsulation-2020
+  year: 2020
+  title: Complete Dynamic Reconstruction of C60, C70, and (C59N)2 Encapsulation into an Adaptable Supramolecular Nanocapsule
+  authors: C. García-Simón et al.; F. Feixas; X. Ribas
+  journal: Journal of the American Chemical Society 142, 16051–16063
+  doi: 10.1021/jacs.0c07591
+  note: Corresponding author
+  theme: Supramolecular recognition
+
+- id: folding-2015
+  year: 2015
+  title: Accelerated Molecular Dynamics Simulations of Protein Folding
+  authors: Y. Miao; F. Feixas; C. Eun; J. A. McCammon
+  journal: Journal of Computational Chemistry 36, 1536–1549
+  doi: 10.1002/jcc.23964
+  note: Equal-contribution first author and corresponding author
+  theme: Enhanced sampling
+
+- id: aromaticity-2015
+  year: 2015
+  title: Quantifying Aromaticity with Electron Delocalization Measures
+  authors: F. Feixas; E. Matito; J. Poater; M. Solà
+  journal: Chemical Society Reviews 44, 6434–6451
+  doi: 10.1039/C5CS00066A
+  note: Review arising from doctoral research
+  theme: Fundamental theoretical chemistry
+

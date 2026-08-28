@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Portrait placeholder</title>
+  <desc id="desc">Neutral placeholder for a future team member photograph.</desc>
+  <rect width="800" height="1000" fill="#eeeae7"/>
+  <circle cx="400" cy="360" r="125" fill="#d8d1da"/>
+  <path d="M160 850c18-190 107-294 240-294s222 104 240 294" fill="#d8d1da"/>
+  <circle cx="678" cy="152" r="34" fill="#66508f" opacity=".78"/>
+</svg>
+

@@ -1,0 +1,77 @@
+---
+title: "Research"
+description: "Ferran Feixas's research in molecular dynamics, enzyme catalysis, environment-dependent biomolecular function and supramolecular recognition."
+---
+
+::: {.page-intro}
+<div class="eyebrow">Scientific vision</div>
+
+Research in the Feixas team uses molecular simulation as a computational microscope. The objective is not simply to produce trajectories, but to reconstruct molecular processes across relevant timescales, identify the physical interactions that control them and turn that mechanistic understanding into testable design principles.
+
+The programme links conformational dynamics, environmental conditions, molecular recognition and chemical reactivity through integrative computational workflows.
+:::
+
+::: {.research-section}
+## Molecular Dynamics, Enhanced Sampling & Molecular Mechanisms
+
+Molecular processes often span timescales far beyond those reached by a single conventional simulation. We therefore combine molecular dynamics with enhanced-sampling strategies, free-energy analysis and dynamical network models to recover conformational landscapes and connect fast molecular fluctuations with slower functional transitions. The focus is on the sequence of events: how ligands approach and bind, how proteins move between functional substates and how information propagates through an allosteric system. A representative example is the reconstruction of the millisecond activation of imidazole glycerol phosphate synthase, which connected substrate recognition, interdomain closure, oxyanion-hole formation and long-range correlated motions in a single mechanistic model.
+
+<div class="methods">Methods · Molecular dynamics · Accelerated MD · Metadynamics · Free-energy landscapes · Dynamical networks</div>
+
+::: {.representative}
+**Representative work**
+
+- [Time evolution of the millisecond allosteric activation of IGPS](https://doi.org/10.1021/jacs.1c12629), *JACS* (2022)
+- [Accelerated molecular dynamics simulations of protein folding](https://doi.org/10.1002/jcc.23964), *Journal of Computational Chemistry* (2015)
+- Molecular dynamics simulations on *Aspergillus niger* monoamine oxidase, *Advanced Synthesis & Catalysis* (2019)
+:::
+:::
+
+::: {.research-section}
+## Enzyme Catalysis & Computational Biomolecular Design
+
+Enzymatic function emerges from the interplay of conformational dynamics, electrostatics, chemical reactivity and environmental context. Together with CompBioCat, we pursue an integrative multiscale strategy that combines molecular dynamics and enhanced sampling with quantum chemistry, QM/MM calculations and electrostatic analysis. This framework is used to study catalytic cycles, distal regulation, substrate access and product release, and to understand how mutations reshape the physical environment of an active site. Mechanistic hypotheses are developed alongside experimental collaborators and used to guide the design and interpretation of biocatalysts, enzyme variants and bioactive molecules.
+
+<div class="methods">Methods · MD and enhanced sampling · QM/MM · Electrostatic analysis · Free-energy methods · Mechanism-guided design</div>
+
+::: {.representative}
+**Representative work**
+
+- [Distal mutations in a designed retro-aldolase alter loop dynamics](https://doi.org/10.1021/jacs.5c05134), *JACS* (2025)
+- Multiscale computational modelling for new metalloenzyme-catalysed reactions, Wiley (2025/2026)
+- From design to in vivo evaluation of soluble epoxide hydrolase inhibitors, *Journal of Medicinal Chemistry* (2021)
+:::
+:::
+
+::: {.research-section}
+## Environment-Dependent Biomolecular Processes
+
+Biomolecules do not operate under a single, context-free set of conditions. Protonation, pH, ligand occupancy, molecular crowding, temperature and other perturbations can change the accessible conformational ensemble and, in turn, recognition and function. We develop and test simulation protocols that represent these conditions more realistically. Current work examines how environment-dependent changes propagate through binding pathways and protein dynamics, with particular attention to the uncertainty introduced by protonation-state choices and to the need for explicit, testable comparisons between molecular models.
+
+<div class="methods">Methods · Constant-pH-informed MD · Protonation-state analysis · Ligand recognition · Context-aware simulation</div>
+
+::: {.representative}
+**Representative work**
+
+- [Changes in protonation states can alter ligand-binding pathways](https://doi.org/10.3389/fmolb.2022.922361), *Frontiers in Molecular Biosciences* (2022)
+- Protein-kinase inhibitor selectivity and liver tumourigenesis, *Nature* (2019)
+- Soluble epoxide hydrolase inhibitor recognition, *Journal of Medicinal Chemistry* series (2020–2025)
+:::
+:::
+
+::: {.research-section}
+## Supramolecular Recognition, Dynamics & Reactivity
+
+Adaptive hosts, nanocapsules and mechanically interlocked molecules display dynamic behaviour that is difficult to infer from static structures alone. In collaboration with experimental supramolecular chemists, we use simulation to follow guest approach, encapsulation, exchange, shuttling and confined motion. These studies link host flexibility and guest accessibility with selectivity and reactivity, including the regioselective functionalisation of fullerenes through supramolecular masks. By resolving the molecular events behind recognition and confinement, the work provides a mechanistic basis for designing selective assemblies and reactions in complex host–guest systems.
+
+<div class="methods">Methods · Host–guest MD · Accelerated MD · Binding and release pathways · Confinement · Supramolecular reactivity</div>
+
+::: {.representative}
+**Representative work**
+
+- [Complete dynamic reconstruction of fullerene encapsulation](https://doi.org/10.1021/jacs.0c07591), *JACS* (2020)
+- [Regioswitchable Bingel bis-functionalisation of C70](https://doi.org/10.1021/jacs.3c10808), *JACS* (2024)
+- [Supramolecular mask regioconverter](https://doi.org/10.31635/ccschem.024.202405057), *CCS Chemistry* (2025)
+:::
+:::
+

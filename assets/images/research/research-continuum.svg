@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 620" role="img" aria-labelledby="title desc">
+  <title id="title">Research continuum from molecular dynamics to design</title>
+  <desc id="desc">An abstract scientific diagram connecting dynamics, environment, reactivity and design.</desc>
+  <rect width="680" height="620" fill="#f3f0ed"/>
+  <g fill="none" stroke="#d9d2df" stroke-width="1.5">
+    <ellipse cx="340" cy="310" rx="256" ry="148" transform="rotate(-24 340 310)"/>
+    <ellipse cx="340" cy="310" rx="256" ry="148" transform="rotate(28 340 310)"/>
+    <circle cx="340" cy="310" r="192"/>
+  </g>
+  <g fill="#66508f">
+    <circle cx="175" cy="185" r="11"/><circle cx="506" cy="171" r="8"/>
+    <circle cx="540" cy="405" r="12"/><circle cx="218" cy="471" r="9"/>
+    <circle cx="345" cy="310" r="26"/>
+  </g>
+  <g fill="#fbfaf8" stroke="#66508f" stroke-width="3">
+    <circle cx="253" cy="254" r="13"/><circle cx="428" cy="251" r="14"/>
+    <circle cx="440" cy="365" r="10"/><circle cx="278" cy="375" r="12"/>
+  </g>
+  <g stroke="#66508f" stroke-width="2" opacity=".65">
+    <path d="M186 192L244 247M266 257L320 296M370 301L416 259M440 244L497 178"/>
+    <path d="M226 462L269 387M290 369L324 326M367 326L430 360M451 373L528 399"/>
+  </g>
+  <g fill="#45335f" font-family="Arial, sans-serif" font-size="19" font-weight="600">
+    <text x="93" y="142">DYNAMICS</text>
+    <text x="462" y="127">ENVIRONMENT</text>
+    <text x="462" y="469">REACTIVITY</text>
+    <text x="116" y="516">DESIGN</text>
+  </g>
+  <text x="340" y="316" fill="#fff" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="700">TIME</text>
+  <text x="340" y="572" fill="#766f79" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" letter-spacing="1.5">FROM MOLECULAR PROCESS TO MECHANISTIC KNOWLEDGE</text>
+</svg>
+

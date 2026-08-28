@@ -1,0 +1,132 @@
+---
+title: "Ferran Feixas"
+pagetitle: "Ferran Feixas | Computational Biochemistry & Biomolecular Design"
+title-block-style: none
+page-layout: full
+toc: false
+---
+
+<style>#title-block-header { display: none; }</style>
+
+::: {.hero}
+::: {.hero-content}
+<div class="eyebrow">Institute of Computational Chemistry and Catalysis · University of Girona</div>
+
+# Ferran Feixas
+
+<div class="hero-subtitle">Computational Biochemistry & Biomolecular Design</div>
+
+<p class="hero-copy">We develop computational strategies to understand how molecular dynamics, environment and chemical reactivity shape biomolecular function, and use that mechanistic knowledge to guide molecular and biomolecular design.</p>
+
+<p class="affiliation">Ramón y Cajal Researcher and Principal Investigator<br>IQCC · University of Girona · Girona, Catalonia, Spain</p>
+
+::: {.button-row}
+[Research](research.qmd){.btn .btn-primary}
+[Publications](publications.qmd){.btn .btn-outline-primary}
+[CV](cv.qmd){.btn .btn-outline-primary}
+[CompBioCat →](https://compbiocat.github.io/){.btn .btn-link}
+:::
+
+<div class="micro-list"><span>Molecular dynamics</span><span>Enhanced sampling</span><span>Multiscale modelling</span><span>Mechanism-guided design</span></div>
+:::
+
+::: {.hero-visual}
+<img class="hero-portrait" src="assets/images/profile/ferran-feixas.jpg" alt="Portrait of Ferran Feixas">
+:::
+:::
+
+<div class="eyebrow">Research</div>
+
+## Molecular processes, reconstructed across scales
+
+<p class="lead">The central aim is to move from simulation trajectories to a mechanistic account of complex molecular processes: how they evolve in time, how their environment reshapes them and how that knowledge can inform design.</p>
+
+::: {.numbered-grid}
+::: {.numbered-item}
+<div class="number">01</div>
+<div><h3>Molecular Dynamics & Molecular Mechanisms</h3><p>Reconstructing conformational landscapes, kinetics and the time evolution of biomolecular processes with molecular dynamics, enhanced sampling and network analysis.</p></div>
+:::
+
+::: {.numbered-item}
+<div class="number">02</div>
+<div><h3>Enzyme Catalysis & Biomolecular Design</h3><p>Connecting protein dynamics, electrostatics and chemical reactivity through integrative MD, QM and QM/MM workflows to understand and design biocatalytic function.</p></div>
+:::
+
+::: {.numbered-item}
+<div class="number">03</div>
+<div><h3>Environment-Dependent Biomolecular Function</h3><p>Resolving how protonation, pH, ligands, crowding and other environmental conditions reshape recognition, conformational behaviour and function.</p></div>
+:::
+
+::: {.numbered-item}
+<div class="number">04</div>
+<div><h3>Supramolecular Dynamics & Recognition</h3><p>Following host–guest recognition, encapsulation, molecular motion and regioselective reactivity in adaptive cages, capsules and mechanically interlocked systems.</p></div>
+:::
+:::
+
+<div class="eyebrow">Selected research</div>
+
+## Mechanistic highlights
+
+::: {.highlight-grid}
+::: {.highlight-card}
+<div class="meta">Protein allostery · JACS 2022</div>
+
+### Millisecond allosteric activation
+
+An integrative simulation strategy reconstructed the ordered molecular events that connect ligand binding with the allosterically active state of imidazole glycerol phosphate synthase across the millisecond timescale.
+
+[Read the publication →](https://doi.org/10.1021/jacs.1c12629)
+:::
+
+::: {.highlight-card}
+<div class="meta">Environment · Frontiers 2022</div>
+
+### Protonation reshapes binding pathways
+
+Constant-pH-informed modelling showed that changing protonation states along a recognition pathway can alter the binding routes recovered from spontaneous-binding simulations.
+
+[Read the publication →](https://doi.org/10.3389/fmolb.2022.922361)
+:::
+
+::: {.highlight-card}
+<div class="meta">Biocatalysis · JACS 2025</div>
+
+### Distal mutations and catalytic dynamics
+
+Molecular dynamics, structural analysis and kinetics connected distal mutations with altered loop dynamics and a shift in the rate-limiting step of a designed retro-aldolase.
+
+[Read the publication →](https://doi.org/10.1021/jacs.5c05134)
+:::
+
+::: {.highlight-card}
+<div class="meta">Supramolecular recognition · JACS 2020</div>
+
+### Dynamic fullerene encapsulation
+
+Long-timescale simulation and NMR were combined to reconstruct fullerene binding and release in an adaptable nanocapsule from nanoseconds to seconds.
+
+[Read the publication →](https://doi.org/10.1021/jacs.0c07591)
+:::
+:::
+
+::: {.feature-band}
+![](assets/images/team/compbiocat-team.jpg){fig-alt="Members of the CompBioCat research team outdoors in Girona"}
+
+::: {}
+<div class="eyebrow">Research team</div>
+
+## CompBioCat
+
+Ferran Feixas and Marc Garcia-Borràs co-lead the CompBioCat research team at IQCC, University of Girona. The group integrates molecular dynamics, enhanced sampling, quantum chemistry and QM/MM modelling to understand biochemical and biocatalytic systems and translate mechanism into design.
+
+[Meet Ferran's team](team.qmd) · [Visit CompBioCat →](https://compbiocat.github.io/)
+:::
+:::
+
+<div class="eyebrow">Selected publications</div>
+
+## Representative work
+
+{{< include _generated/selected-publications.html >}}
+
+[View all publications →](publications.qmd)

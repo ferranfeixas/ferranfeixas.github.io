@@ -1,0 +1,33 @@
+---
+title: "Contact"
+description: "Contact Ferran Feixas at the Institute of Computational Chemistry and Catalysis, University of Girona."
+toc: false
+---
+
+::: {.page-intro}
+<div class="eyebrow">Get in touch</div>
+
+For research, teaching and collaboration enquiries, contact Ferran directly by email.
+:::
+
+::: {.contact-panel}
+::: {}
+## Ferran Feixas
+
+Institute of Computational Chemistry and Catalysis (IQCC)  
+University of Girona  
+Girona, Catalonia, Spain
+
+[ferran.feixas@udg.edu](mailto:ferran.feixas@udg.edu){.btn .btn-primary}
+:::
+
+::: {}
+## Profiles & links
+
+- [ORCID](https://orcid.org/0000-0001-5147-0000)
+- [GitHub](https://github.com/ferranfeixas)
+- [University of Girona research portal](https://recerca.udg.edu/en/persons/ferran-feixas-gerones-2/)
+- [CompBioCat research group](https://compbiocat.github.io/)
+:::
+:::
+

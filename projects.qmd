@@ -1,0 +1,17 @@
+---
+title: "Projects"
+description: "Selected current and recent research projects led by or involving Ferran Feixas."
+toc: false
+---
+
+::: {.page-intro}
+<div class="eyebrow">Research leadership & collaboration</div>
+
+Selected current and recent programmes supporting computational reconstruction of biomolecular processes, integrative biocatalysis, molecular recognition and sustainable molecular design.
+:::
+
+{{< include _generated/project-cards.html >}}
+
+## Computational resources
+
+Since 2019, Ferran has led allocations through the Spanish Supercomputing Network (RES), with additional access through PRACE. These resources support long-timescale molecular simulation and multiscale modelling across the team's research programme.

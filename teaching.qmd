@@ -1,0 +1,37 @@
+---
+title: "Teaching"
+description: "Teaching, advanced training and research supervision by Ferran Feixas."
+---
+
+::: {.page-intro}
+<div class="eyebrow">Education & training</div>
+
+Teaching connects physical chemistry and computational modelling with practical data analysis, molecular simulation and research-led problem solving. Ferran has taught continuously across chemistry, biology, biotechnology and environmental science programmes at the University of Girona.
+:::
+
+## Teaching at the University of Girona
+
+Ferran contributes to undergraduate and master's teaching in physical chemistry, quantum and computational chemistry, biomolecular modelling and bioinformatics. His teaching portfolio includes:
+
+- Physical Chemistry and Physical Chemistry Laboratory
+- Biomolecular Design
+- Design and Simulation of Bioactive Molecules
+- Applied Bioinformatics and Fundamentals of Bioinformatics
+- Integrated Scientific Techniques
+
+Courses combine conceptual foundations with computer-based practical work in molecular modelling and biochemical data analysis, rather than treating computation as a separate technical exercise.
+
+## Advanced training
+
+Since 2023, Ferran has contributed invited teaching to the Erasmus Mundus Master in Theoretical Chemistry and Computational Modelling (TCCM), including intensive sessions on advanced and high-performance molecular dynamics in Valencia, Spain, and Aspet, France.
+
+## Research training & supervision
+
+Ferran has supervised two completed PhD theses and, as of the June 2026 CV, six ongoing doctoral projects. He has also supervised five master's theses and twenty-three undergraduate research projects. Current supervision spans enzyme dynamics, electrostatic confinement, multiscale biocatalysis, time-resolved biomolecular processes and supramolecular recognition.
+
+[Meet the current team →](team.qmd)
+
+## Science education & outreach
+
+Ferran has maintained a long-term collaboration with Institut Jaume Vicens Vives through the CiMs-Cellex programme. Since 2014 he has taught general chemistry to International Baccalaureate students and mentored selected students in summer research projects at IQCC, connecting pre-university education with computational research practice.
+

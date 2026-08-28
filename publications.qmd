@@ -1,0 +1,28 @@
+---
+title: "Publications"
+description: "Complete publication list for Ferran Feixas, with selected representative work across computational biochemistry and supramolecular chemistry."
+toc: false
+---
+
+::: {.page-intro}
+<div class="eyebrow">Research output</div>
+
+This page presents Ferran Feixas's journal publications in reverse chronological order. Ferran Feixas is emphasized in each author list, and DOI links are included where verified.
+
+[ORCID](https://orcid.org/0000-0001-5147-0000) · [University of Girona research portal](https://recerca.udg.edu/en/persons/ferran-feixas-gerones-2/)
+:::
+
+## Selected publications
+
+{{< include _generated/selected-publications.html >}}
+
+## Complete journal list
+
+{{< include _generated/publications.html >}}
+
+## Book chapters
+
+- Calvó-Tusell, C.; Maria-Solano, M.; Garcia-Borràs, M.; **Feixas, F.** “Integrative Multiscale Modeling of Biomolecular Interactions: From Mechanistic Understanding to Design.” In *Computational Modeling of Biomolecular Interactions*, Y. Miao (ed.), Wiley, 2026. Corresponding author.
+- **Feixas, F.**; Garcia-Borràs, M. “Multiscale Computational Modeling for the Discovery and Characterization of New Metalloenzyme-Catalyzed Reactions.” In *Computational Bioinorganics: From Description to Prediction*, J. D. Maréchal (ed.), Wiley, 2025/2026. Corresponding author.
+- **Feixas, F.**; Matito, E.; Poater, J.; Solà, M. “Rules of Aromaticity.” In *Applications of Topological Methods in Molecular Chemistry*, Springer, 2016.
+- **Feixas, F.**; Poater, J.; Matito, E.; Solà, M. “Aromaticity of Organic and Inorganic Heterocycles.” In *Structure, Bonding and Reactivity of Heterocyclic Compounds*, Springer, 2014.
