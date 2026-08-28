@@ -184,7 +184,7 @@ h3 { font-size: 1.18rem; }
 
 .hero-visual .hero-portrait {
   display: block;
-  max-width: 420px;
+  max-width: 300px;
   aspect-ratio: 4 / 5;
   margin-left: auto;
   border-radius: 2px;
@@ -264,6 +264,14 @@ h3 { font-size: 1.18rem; }
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+  object-position: center 55%;
+}
+
+.team-group-photo {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 55%;
 }
 
 .team-grid {
@@ -375,7 +383,7 @@ h3 { font-size: 1.18rem; }
 
 @media (max-width: 991px) {
   .hero { grid-template-columns: 1fr; min-height: auto; }
-  .hero-visual { max-width: 620px; }
+  .hero-visual { max-width: 300px; margin-inline: auto; }
   .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .feature-band { grid-template-columns: 1fr; }
 }

@@ -6,28 +6,28 @@ description: "Academic trajectory, research profile and selected achievements of
 ::: {.page-intro}
 <div class="eyebrow">Academic profile</div>
 
-Ferran Feixas is a Ramón y Cajal Researcher and Principal Investigator at the Institute of Computational Chemistry and Catalysis (IQCC), University of Girona. He develops and applies computational strategies for reconstructing biochemical and supramolecular processes and translating mechanistic knowledge into molecular design.
+Ferran Feixas is a Ramón y Cajal Researcher and Principal Investigator at the Institute of Computational Chemistry and Catalysis (IQCC) and the Department of Chemistry, University of Girona. He develops and applies computational strategies for reconstructing biochemical and supramolecular processes and translating mechanistic knowledge into molecular design.
 :::
 
 ## Current position
 
 **2022–present** · Ramón y Cajal Researcher and Principal Investigator  
-Institute of Computational Chemistry and Catalysis, University of Girona
+Institute of Computational Chemistry and Catalysis and Department of Chemistry, University of Girona
 
 ## Education & appointments
 
 ::: {.timeline}
 ::: {.timeline-row}
-<div class="period">2019–2022</div><div><strong>Junior Principal Investigator (JIN)</strong><br>IQCC, University of Girona</div>
+<div class="period">2019–2022</div><div><strong>Junior Principal Investigator (JIN)</strong><br>IQCC and Department of Chemistry, University of Girona</div>
 :::
 ::: {.timeline-row}
-<div class="period">2018–2019</div><div><strong>Senior Researcher</strong><br>IQCC, University of Girona</div>
+<div class="period">2018–2019</div><div><strong>Senior Researcher</strong><br>IQCC and Department of Chemistry, University of Girona</div>
 :::
 ::: {.timeline-row}
-<div class="period">2015–2017</div><div><strong>Marie Skłodowska-Curie Individual Fellow</strong><br>IQCC, University of Girona</div>
+<div class="period">2015–2017</div><div><strong>Marie Skłodowska-Curie Individual Fellow</strong><br>IQCC and Department of Chemistry, University of Girona</div>
 :::
 ::: {.timeline-row}
-<div class="period">2014–2015</div><div><strong>Beatriu de Pinós Postdoctoral Researcher</strong><br>IQCC, University of Girona</div>
+<div class="period">2014–2015</div><div><strong>Beatriu de Pinós Postdoctoral Researcher</strong><br>IQCC and Department of Chemistry, University of Girona</div>
 :::
 ::: {.timeline-row}
 <div class="period">2012–2014</div><div><strong>Beatriu de Pinós Postdoctoral Researcher</strong><br>J. Andrew McCammon group, University of California San Diego</div>
@@ -47,7 +47,6 @@ Institute of Computational Chemistry and Catalysis, University of Girona
 - Principal Investigator, Ramón y Cajal programme RYC2020-029552-I (2022–2027)
 - Co-Principal Investigator, TED2021-130173B-C42 (2022–2024)
 - Principal Investigator, JIN project RTI2018-101032-J-I00 (2019–2022)
-- Deputy coordinator, ERC Consolidator Grant BioReInt (2026–2031; PI Marc Garcia-Borràs)
 
 ## Fellowships & selected recognition
 

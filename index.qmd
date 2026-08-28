@@ -1,6 +1,6 @@
 ---
-title: "Ferran Feixas"
-pagetitle: "Ferran Feixas | Computational Biochemistry & Biomolecular Design"
+title: "Ferran Feixas Research"
+pagetitle: "Ferran Feixas Research | Computational Chemistry & Molecular Design"
 title-block-style: none
 page-layout: full
 toc: false
@@ -10,15 +10,15 @@ toc: false
 
 ::: {.hero}
 ::: {.hero-content}
-<div class="eyebrow">Institute of Computational Chemistry and Catalysis · University of Girona</div>
+<div class="eyebrow">Institute of Computational Chemistry and Catalysis and Department of Chemistry · University of Girona</div>
 
-# Ferran Feixas
+# Ferran Feixas Research
 
-<div class="hero-subtitle">Computational Biochemistry & Biomolecular Design</div>
+<div class="hero-subtitle">Computational Chemistry & Molecular Design</div>
 
 <p class="hero-copy">We develop computational strategies to understand how molecular dynamics, environment and chemical reactivity shape biomolecular function, and use that mechanistic knowledge to guide molecular and biomolecular design.</p>
 
-<p class="affiliation">Ramón y Cajal Researcher and Principal Investigator<br>IQCC · University of Girona · Girona, Catalonia, Spain</p>
+<p class="affiliation">Ramón y Cajal Researcher and Principal Investigator<br>IQCC · Department of Chemistry · University of Girona · Girona, Catalonia, Spain</p>
 
 ::: {.button-row}
 [Research](research.qmd){.btn .btn-primary}
@@ -117,7 +117,7 @@ Long-timescale simulation and NMR were combined to reconstruct fullerene binding
 
 ## CompBioCat
 
-Ferran Feixas and Marc Garcia-Borràs co-lead the CompBioCat research team at IQCC, University of Girona. The group integrates molecular dynamics, enhanced sampling, quantum chemistry and QM/MM modelling to understand biochemical and biocatalytic systems and translate mechanism into design.
+Ferran Feixas and Marc Garcia-Borràs co-lead the CompBioCat research team at IQCC and the Department of Chemistry, University of Girona. The group integrates molecular dynamics, enhanced sampling, quantum chemistry and QM/MM modelling to understand biochemical and biocatalytic systems and translate mechanism into design.
 
 [Meet Ferran's team](team.qmd) · [Visit CompBioCat →](https://compbiocat.github.io/)
 :::

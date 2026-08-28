@@ -1,4 +1,4 @@
-# Ferran Feixas academic website
+# Ferran Feixas Research website
 
 Personal academic website for Ferran Feixas, built with [Quarto](https://quarto.org/) and deployed to GitHub Pages.
 

@@ -6,22 +6,6 @@
   status: current
   description: Develops computational strategies to reconstruct biomolecular and supramolecular processes across their relevant timescales.
 
-- reference: ERC-2025-CoG-101232334-BioReInt
-  title: Controlling Reactive Intermediates in Biocatalysis through Computational Design Tools
-  scheme: ERC Consolidator Grant
-  period: 2026–2031
-  role: Deputy coordinator and research-team co-lead; PI Marc Garcia-Borràs
-  status: current
-  description: Integrates computation and experiment to control reactive intermediates in biocatalysis through molecular design.
-
-- reference: AIA2025-163492-C51
-  title: Autonomous Artificial Intelligence Driven Discovery of Sustainable Fuels, Industrial Feedstocks, and Materials (2AID)
-  scheme: Research Projects in Artificial Intelligence
-  period: 2025–2029
-  role: Research team member; PI Juan V. Alegre-Requena
-  status: current
-  description: Contributes computational chemistry expertise to autonomous discovery workflows for sustainable molecular systems.
-
 - reference: PID2022-141676NB-I00
   title: Integrative Computational Modelling of Biochemical and Biocatalytic Processes, from Understanding to Design
   scheme: Generación de Conocimiento
@@ -61,4 +45,3 @@
   role: Principal Investigator
   status: completed
   description: Developed simulation approaches for molecular recognition, assembly and catalysis in metal-directed systems.
-

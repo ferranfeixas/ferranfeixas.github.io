@@ -13,18 +13,18 @@ project:
     - contact.qmd
 
 website:
-  title: "Ferran Feixas | Computational Biochemistry & Biomolecular Design"
+  title: "Ferran Feixas Research | Computational Chemistry & Molecular Design"
   site-url: "https://ferranfeixas.github.io"
   description: "Ferran Feixas develops computational strategies to connect molecular dynamics, environment and reactivity with biomolecular function and design."
   favicon: assets/images/favicon.svg
   open-graph:
-    title: "Ferran Feixas | Computational Biochemistry & Biomolecular Design"
+    title: "Ferran Feixas Research | Computational Chemistry & Molecular Design"
     description: "Computational strategies for understanding molecular dynamics, environment, reactivity and biomolecular design."
     image: assets/images/team/compbiocat-team.jpg
   twitter-card:
     image: assets/images/team/compbiocat-team.jpg
   navbar:
-    title: "Ferran Feixas"
+    title: "Ferran Feixas Research"
     background: light
     pinned: true
     collapse-below: lg
@@ -45,14 +45,14 @@ website:
         href: contact.qmd
   page-footer:
     left: |
-      **Ferran Feixas**  
-      IQCC · University of Girona  
+      **Ferran Feixas Research**  
+      IQCC · Department of Chemistry · University of Girona  
       Girona, Catalonia, Spain
     center: |
       [Email](mailto:ferran.feixas@udg.edu) · [ORCID](https://orcid.org/0000-0001-5147-0000) · [GitHub](https://github.com/ferranfeixas)
     right: |
       [CompBioCat](https://compbiocat.github.io/)  
-      Computational Biochemistry & Biomolecular Design
+      Computational Chemistry & Molecular Design
 
 format:
   html:

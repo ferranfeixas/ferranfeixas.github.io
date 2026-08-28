@@ -1,6 +1,6 @@
 ---
 title: "Contact"
-description: "Contact Ferran Feixas at the Institute of Computational Chemistry and Catalysis, University of Girona."
+description: "Contact Ferran Feixas at the Institute of Computational Chemistry and Catalysis and the Department of Chemistry, University of Girona."
 toc: false
 ---
 
@@ -15,6 +15,7 @@ For research, teaching and collaboration enquiries, contact Ferran directly by e
 ## Ferran Feixas
 
 Institute of Computational Chemistry and Catalysis (IQCC)  
+Department of Chemistry  
 University of Girona  
 Girona, Catalonia, Spain
 
@@ -30,4 +31,3 @@ Girona, Catalonia, Spain
 - [CompBioCat research group](https://compbiocat.github.io/)
 :::
 :::
-
